@@ -102,9 +102,9 @@ h1, h2, h3, h4 { font-weight: 400; }
 
 .bg-slider { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background-color: #000; }
 .bg-slider .slide { position: absolute; width: 100%; height: 100%; background-size: cover; background-position: center; opacity: 0; animation: smoothFadeBg 18s infinite ease-in-out; filter: brightness(0.5) sepia(0.25); }
-.bg-slider .slide:nth-child(1) { background-image: url('Foto_Prewed/atsil-231.jpg'); animation-delay: 0s; }
-.bg-slider .slide:nth-child(2) { background-image: url('Foto_Prewed/atsil-230.jpg'); animation-delay: 6s; }
-.bg-slider .slide:nth-child(3) { background-image: url('Foto_Prewed/atsil-221.jpg'); animation-delay: 12s; }
+.bg-slider .slide:nth-child(1) { background-image: url('https://res.cloudinary.com/ace12/image/upload/v1781646603/atsil-231_bbvd3d.jpg'); animation-delay: 0s; }
+.bg-slider .slide:nth-child(2) { background-image: url('https://res.cloudinary.com/ace12/image/upload/v1781646602/atsil-230_voc7uu.jpg'); animation-delay: 6s; }
+.bg-slider .slide:nth-child(3) { background-image: url('https://res.cloudinary.com/ace12/image/upload/v1781646383/atsil-221_cumqlt.jpg'); animation-delay: 12s; }
 @keyframes smoothFadeBg { 0%, 100% { opacity: 0; transform: scale(1); } 12%, 33% { opacity: 1; transform: scale(1.04); } 45% { opacity: 0; transform: scale(1.08); } }
 
 #cover-screen h3 { font-size: 1.1rem; letter-spacing: 6px; text-transform: uppercase; margin-bottom: 15px; font-weight: 300; }
@@ -168,8 +168,8 @@ h1, h2, h3, h4 { font-weight: 400; }
 #events-section { position: relative; overflow: hidden; }
 .we-section-bg { position: absolute; top:0; left:0; width:100%; height:100%; z-index: 0; opacity: 0.08; overflow: hidden; }
 .we-section-bg .we-slide { position: absolute; width:100%; height:100%; background-size: cover; background-position: center; opacity: 0; animation: smoothFadeBg 12s infinite ease-in-out; }
-.we-section-bg .we-slide:nth-child(1) { background-image: url('Foto_Prewed/JFRL9525.jpg'); animation-delay: 0s; }
-.we-section-bg .we-slide:nth-child(2) { background-image: url('Foto_Prewed/JFRL9596.jpg'); animation-delay: 6s; }
+.we-section-bg .we-slide:nth-child(1) { background-image: url('https://res.cloudinary.com/ace12/image/upload/v1781646606/JFRL9525_xbf1tk.jpg'); animation-delay: 0s; }
+.we-section-bg .we-slide:nth-child(2) { background-image: url('https://res.cloudinary.com/ace12/image/upload/v1781646607/JFRL9596_n2p9we.jpg'); animation-delay: 6s; }
 
 .event-flex { display: flex; justify-content: center; flex-wrap: wrap; gap: 35px; margin-top: 40px; position: relative; z-index: 1; }
 .event-inner-card { flex: 1; min-width: 280px; text-align: center; background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(5px); }
@@ -181,8 +181,8 @@ h1, h2, h3, h4 { font-weight: 400; }
 #story-section { position: relative; overflow: hidden; background-color: #eeeae1; padding: 110px 20px; display: flex; justify-content: center; }
 .story-faint-slider { position: absolute; top:0; left:0; width:100%; height:100%; opacity: 0.08; z-index: 1; }
 .story-faint-slider .faint-slide { position: absolute; width:100%; height:100%; background-size: cover; background-position: center; opacity: 0; animation: smoothFadeBg 14s infinite ease-in-out; }
-.story-faint-slider .faint-slide:nth-child(1) { background-image: url('Foto_Prewed/JFRL9319.jpg'); animation-delay: 0s; }
-.story-faint-slider .faint-slide:nth-child(2) { background-image: url('Foto_Prewed/JFRL9314.jpg'); animation-delay: 7s; }
+.story-faint-slider .faint-slide:nth-child(1) { background-image: url('https://res.cloudinary.com/ace12/image/upload/v1781646604/JFRL9319_r6ds8v.jpg'); animation-delay: 0s; }
+.story-faint-slider .faint-slide:nth-child(2) { background-image: url('https://res.cloudinary.com/ace12/image/upload/v1781646605/JFRL9314_o5a4d0.jpg'); animation-delay: 7s; }
 
 .story-box-layout { position: relative; z-index: 2; display: flex; max-width: 1050px; width: 100%; background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(10px); box-shadow: 0 30px 60px rgba(58,32,10,0.05); border-radius: var(--radius-outer); overflow: hidden; border: 1px solid var(--accent-muted); }
 
@@ -206,7 +206,7 @@ h1, h2, h3, h4 { font-weight: 400; }
 .rotated-title { writing-mode: vertical-rl; transform: rotate(180deg); font-family: var(--font-serif); font-size: 2.3rem; color: #c0b3a0; letter-spacing: 5px; text-transform: uppercase; font-weight: 300; }
 
 /* ================= 7. GALLERY SECTION ================= */
-#gallery-section { background: linear-gradient(rgba(245, 242, 235, 0.88), rgba(245, 242, 235, 0.88)), url('Foto_Prewed/JFRL9596.jpg') center/cover no-repeat fixed; padding: 100px 20px; }
+#gallery-section { background: linear-gradient(rgba(245, 242, 235, 0.88), rgba(245, 242, 235, 0.88)), url('https://res.cloudinary.com/ace12/image/upload/v1781646607/JFRL9596_n2p9we.jpg') center/cover no-repeat fixed; padding: 100px 20px; }
 .gallery-wrapper { max-width: 900px; margin: 0 auto; position: relative; }
 .video-container { position: relative; width: 100%; padding-bottom: 56.25%; height: 0; border-radius: var(--radius-inner); overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.1); margin-bottom: 40px; }
 .video-container iframe { position: absolute; top: 0; left: 0; width: 100%; height: 100%; border: none; }
@@ -336,7 +336,7 @@ h1, h2, h3, h4 { font-weight: 400; }
 }
 .closing-scroll-bg { 
     position: absolute; top: 0; left: 0; width: 100%; height: 160%; 
-    background: url('Foto_Prewed/JFRL9553.jpg') center top / cover no-repeat; 
+    background: url('https://res.cloudinary.com/ace12/image/upload/v1781646607/JFRL9553_wzijhi.jpg') center top / cover no-repeat; 
     z-index: -2; animation: autoScrollUpBg 35s linear infinite alternate; 
 }
 @keyframes autoScrollUpBg { 0% { transform: translateY(0); } 100% { transform: translateY(-22%); } }

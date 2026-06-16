@@ -84,7 +84,7 @@ function copyTextData(textString, buttonContext, label) {
 // ==========================================================
 // ACT: SISTEM RSVP FALLBACK LOKAL / API BACKEND
 // ==========================================================
-const SCRIPT_URL = ''; // Opsional: Paste URL Web App Google Script jika Anda memilikinya
+const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyUaY1Rp_1GSn7UsRt4UZmFIDswsam5OyTxvbMA-KW-yrKpq4VH3iSetIRofh2reH_asA/exec'; // Opsional: Paste URL Web App Google Script jika Anda memilikinya
 
 const formRsvp = document.getElementById('weddingRsvpForm');
 const commentAreaContainer = document.getElementById('konfirmasi-area');
