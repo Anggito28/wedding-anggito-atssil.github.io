@@ -4,9 +4,11 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>The Wedding of Tiara & Jati</title>
+    <!-- Google Fonts: Ditambahkan 'Dancing Script' untuk judul Doakan Kami -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Dancing+Script:wght@600&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    <!-- Font Awesome Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     
     <style>
@@ -19,6 +21,8 @@
             --accent-muted: #e3dac9;
             --font-serif: 'Cormorant Garamond', serif;
             --font-sans: 'Montserrat', sans-serif;
+            --font-display: 'Playfair Display', serif;
+            --font-script: 'Dancing Script', cursive;
             --radius-inner: 16px;     
             --radius-outer: 28px;     
             --radius-btn: 30px;       
@@ -100,9 +104,9 @@
 
         .bg-slider { position: absolute; top: 0; left: 0; width: 100%; height: 100%; z-index: -1; background-color: #000; }
         .bg-slider .slide { position: absolute; width: 100%; height: 100%; background-size: cover; background-position: center; opacity: 0; animation: smoothFadeBg 18s infinite ease-in-out; filter: brightness(0.5) sepia(0.25); }
-        .bg-slider .slide:nth-child(1) { background-image: url('https://picsum.photos/1920/1080?random=1'); animation-delay: 0s; }
-        .bg-slider .slide:nth-child(2) { background-image: url('https://picsum.photos/1920/1080?random=2'); animation-delay: 6s; }
-        .bg-slider .slide:nth-child(3) { background-image: url('https://picsum.photos/1920/1080?random=3'); animation-delay: 12s; }
+        .bg-slider .slide:nth-child(1) { background-image: url('Foto_prewed/atsil-231.jpg'); animation-delay: 0s; }
+        .bg-slider .slide:nth-child(2) { background-image: url('Foto_prewed/atsil-230.jpg'); animation-delay: 6s; }
+        .bg-slider .slide:nth-child(3) { background-image: url('Foto_prewed/atsil-221.jpg'); animation-delay: 12s; }
         @keyframes smoothFadeBg { 0%, 100% { opacity: 0; transform: scale(1); } 12%, 33% { opacity: 1; transform: scale(1.04); } 45% { opacity: 0; transform: scale(1.08); } }
 
         #cover-screen h3 { font-size: 1.1rem; letter-spacing: 6px; text-transform: uppercase; margin-bottom: 15px; font-weight: 300; }
@@ -121,11 +125,8 @@
         .cd-box { 
             background: rgba(255, 255, 255, 0.08); 
             border: 1px solid rgba(255, 255, 255, 0.35); 
-            width: 105px; 
-            height: 105px; 
-            border-radius: 50%; 
-            backdrop-filter: blur(4px); 
-            transition: 0.4s ease; 
+            width: 105px; height: 105px; border-radius: 50%; 
+            backdrop-filter: blur(4px); transition: 0.4s ease; 
             display: flex; flex-direction: column; justify-content: center; align-items: center; flex-shrink: 0;
         }
         .cd-box:hover { transform: translateY(-4px); background: rgba(184, 156, 114, 0.3); border-color: var(--accent); }
@@ -145,8 +146,11 @@
         .couple-grid { display: flex; flex-wrap: wrap; justify-content: center; align-items: stretch; gap: 30px; margin-top: 50px; position: relative; }
         .mempelai-profile { text-align: center; flex: 1; min-width: 320px; }
         
+        /* REVISED: Lengkungan Atas Dikembalikan */
         .side-slider-container { 
-            width: 290px; height: 390px; margin: 0 auto 30px; overflow: hidden; border-radius: var(--radius-inner); 
+            width: 290px; height: 390px; margin: 0 auto 30px; overflow: hidden; 
+            border-radius: 140px 140px 16px 16px; /* Lengkungan khas kubah di atas */
+            border: none;
             box-shadow: 0 15px 40px rgba(0, 0, 0, 0.15); position: relative; 
             transition: transform 0.5s ease;
         }
@@ -183,8 +187,8 @@
         #events-section { position: relative; overflow: hidden; }
         .we-section-bg { position: absolute; top:0; left:0; width:100%; height:100%; z-index: 0; opacity: 0.08; overflow: hidden; }
         .we-section-bg .we-slide { position: absolute; width:100%; height:100%; background-size: cover; background-position: center; opacity: 0; animation: smoothFadeBg 12s infinite ease-in-out; }
-        .we-section-bg .we-slide:nth-child(1) { background-image: url('https://picsum.photos/1200/800?random=111'); animation-delay: 0s; }
-        .we-section-bg .we-slide:nth-child(2) { background-image: url('https://picsum.photos/1200/800?random=112'); animation-delay: 6s; }
+        .we-section-bg .we-slide:nth-child(1) { background-image: url('Foto_prewed/JFRL9525.jpg'); animation-delay: 0s; }
+        .we-section-bg .we-slide:nth-child(2) { background-image: url('Foto_prewed/JFRL9596.jpg'); animation-delay: 6s; }
 
         .event-flex { display: flex; justify-content: center; flex-wrap: wrap; gap: 35px; margin-top: 40px; position: relative; z-index: 1; }
         .event-inner-card { flex: 1; min-width: 280px; text-align: center; background: rgba(255, 255, 255, 0.9); backdrop-filter: blur(5px); }
@@ -256,37 +260,142 @@
         .gift-divider { height: 1px; background: rgba(255, 255, 255, 0.5); margin: 40px 0; width: 100%; }
         .gift-icon-large { font-size: 3.5rem; color: #fff; margin-bottom: 15px; }
 
-        /* ================= 9. RSVP SECTION ================= */
-        .rsvp-split-container { display: table; width: 100%; background: #fff; border-radius: var(--radius-outer); border: 1px solid var(--accent-muted); box-shadow: 0 15px 45px rgba(0,0,0,0.03); overflow: hidden; margin-top: 40px; }
-        .rsvp-photo-slider-side { display: table-cell; width: 40%; position: relative; overflow: hidden; background: #000; }
-        .rsvp-track { display: flex; width: 200%; height: 100%; animation: autoSideSlide 8s infinite alternate ease-in-out; }
-        .rsvp-track img { width: 50%; height: 100%; object-fit: cover; filter: sepia(0.2) brightness(0.85); }
-        .rsvp-form-side { display: table-cell; width: 60%; padding: 45px 40px; vertical-align: top; }
-        .form-field-group { margin-bottom: 22px; text-align: left; }
-        .form-input-element { width: 100%; padding: 16px; border: 1px solid #ddd; background: #fafafa; font-family: var(--font-sans); color: var(--primary-text); outline: none; transition: 0.3s ease; border-radius: var(--radius-inner); }
-        .form-input-element:focus { border-color: var(--accent); background: white; box-shadow: 0 0 8px rgba(184, 156, 114, 0.25); }
-        
-        #konfirmasi-area { margin-top: 45px; text-align: left; max-height: 350px; overflow-y: auto; padding-right: 8px; }
-        #konfirmasi-area::-webkit-scrollbar { width: 5px; }
-        #konfirmasi-area::-webkit-scrollbar-thumb { background-color: var(--accent); border-radius: 10px; }
-        
-        .guest-comment-card { background: var(--bg-color); padding: 20px; border-left: 4px solid var(--accent); margin-bottom: 15px; animation: smoothSlideInUp 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); border-radius: var(--radius-inner); }
-        .comment-meta-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 10px; border-bottom: 1px dashed var(--accent-muted); padding-bottom: 8px; }
-        .status-badge { font-size: 0.72rem; padding: 5px 12px; border-radius: var(--radius-btn); background: var(--accent); color: white; letter-spacing: 1px; text-transform: uppercase; font-weight: 600; }
-        .status-badge.absent { background: #9c9489; }
-        @keyframes smoothSlideInUp { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
+        /* ================= 9. REVISED RSVP SECTION (MENYESUAIKAN GAMBAR) ================= */
+        .rsvp-section-wrapper {
+            background-color: #a49e91; /* Background Khaki/Taupe Khas */
+            padding: 80px 20px;
+        }
+        .rsvp-header-title {
+            font-family: var(--font-display);
+            font-size: 3.5rem;
+            font-style: italic;
+            color: #ffffff;
+            margin-bottom: 15px;
+        }
+        .rsvp-header-desc {
+            font-family: var(--font-sans);
+            font-size: 0.95rem;
+            color: #ffffff;
+            font-weight: 500;
+            line-height: 1.6;
+            max-width: 600px;
+            margin: 0 auto 30px;
+        }
+        .rsvp-main-container {
+            background-color: #f7f6f2; /* Warna off-white untuk form box */
+            border-radius: 12px;
+            padding: 30px;
+            max-width: 550px;
+            margin: 0 auto;
+            text-align: left;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+        }
+        .rsvp-input {
+            width: 100%;
+            border: 1px solid #dcd7ce;
+            border-radius: 6px;
+            padding: 14px 15px;
+            margin-bottom: 15px;
+            font-family: var(--font-sans);
+            font-size: 0.9rem;
+            color: #555;
+            background-color: #ffffff;
+            outline: none;
+            transition: border-color 0.3s;
+        }
+        .rsvp-input:focus { border-color: var(--accent); }
+        .btn-rsvp-kirim {
+            background-color: #b1a796;
+            color: #ffffff;
+            border: none;
+            padding: 10px 28px;
+            border-radius: 6px;
+            font-family: var(--font-serif);
+            font-weight: bold;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .btn-rsvp-kirim:hover { background-color: #9c9282; }
 
-        /* ================= 10. DOAKAN KAMI ================= */
+        /* Style Komentar List */
+        .comment-list-area {
+            margin-top: 30px;
+        }
+        .comment-item {
+            border-top: 1px solid #e1dbcf;
+            padding: 18px 0;
+        }
+        .comment-name-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+        .comment-name {
+            font-family: var(--font-sans);
+            font-weight: 700;
+            color: #726048; /* Coklat Bold */
+            font-size: 1.05rem;
+        }
+        /* Badge Status (Hijau, Merah, Strip) */
+        .status-badge-modern {
+            font-family: var(--font-sans);
+            font-size: 0.75rem;
+            font-weight: 600;
+            padding: 3px 10px;
+            border-radius: 12px;
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .status-hadir { background: #e8f5e9; color: #2e7d32; }
+        .status-tidak { background: #ffebee; color: #c62828; }
+        .status-tentative { background: #f5f5f5; color: #616161; }
+
+        .comment-text {
+            font-family: var(--font-sans);
+            color: #5a5a5a;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+        .comment-meta {
+            font-family: var(--font-sans);
+            font-size: 0.75rem;
+            color: #222; /* Warna lebih gelap seperti gambar */
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+        .comment-reply-btn {
+            font-weight: 700;
+            color: #726048;
+            cursor: pointer;
+            margin-left: 10px;
+        }
+
+        /* ================= 10. REVISED DOAKAN KAMI (SMALLER & PRETTIER FONT) ================= */
         .pray-section {
             padding: 80px 20px 60px;
             background-color: var(--bg-card);
         }
-        .pray-container {
-            max-width: 850px;
+        .pray-title-beautiful {
+            font-family: var(--font-script); /* Dancing Script */
+            font-size: 2.8rem; /* Diperkecil */
+            color: #63574c;
+            margin-bottom: 20px;
+        }
+        .pray-content-text {
+            font-family: var(--font-sans);
+            font-size: 0.95rem; /* Diperkecil */
+            color: #555;
+            line-height: 1.8;
+            max-width: 650px;
             margin: 0 auto;
         }
 
-        /* ================= 11. REVISED CLOSING SECTION ================= */
+        /* ================= 11. CLOSING SECTION ================= */
         #closing-section { 
             position: relative; 
             min-height: 100vh; 
@@ -332,7 +441,7 @@
         .footer-icons a { color: white; font-size: 1.6rem; text-decoration: none; transition: 0.3s; }
         .footer-icons a:hover { opacity: 0.6; transform: scale(1.1); }
 
-        /* ================= AUDIO BUTTON STYLING ================= */
+        /* ================= AUDIO BUTTON ================= */
         .music-control-widget { position: fixed; bottom: 35px; right: 35px; width: 55px; height: 55px; background: var(--accent); border-radius: 50%; display: flex; justify-content: center; align-items: center; cursor: pointer; z-index: 9999; box-shadow: 0 6px 20px rgba(0,0,0,0.3); color: white; font-size: 1.25rem; border: none; transition: transform 0.3s ease; }
         .music-control-widget:hover { transform: scale(1.1); }
         .music-control-widget i { animation: spinVinyl 4.5s linear infinite; }
@@ -342,9 +451,6 @@
 
         /* ================= RESPONSIVE ADJUSTMENT ================= */
         @media(max-width: 900px) {
-            .rsvp-split-container { display: block; }
-            .rsvp-photo-slider-side, .rsvp-form-side { display: block; width: 100%; }
-            .rsvp-photo-slider-side { height: 300px; }
             .story-box-layout { flex-direction: column; }
             .story-photo-left { width: 100%; height: 350px; min-height: 350px; }
             .story-timeline-right { width: 100%; flex-direction: column; padding: 35px 20px; }
@@ -364,11 +470,13 @@
             .gift-solid-box { padding: 30px 20px; }
             .section-title { font-size: 2.8rem; }
             .closing-names { font-size: 3.2rem; }
+            .rsvp-header-title { font-size: 2.8rem; }
         }
     </style>
 </head>
 <body>
 
+    <!-- ================= 1. COVER ================= -->
     <div id="cover-screen">
         <div class="bg-slider">
             <div class="slide"></div>
@@ -377,7 +485,7 @@
         </div>
         
         <h3 class="animate-up">The Wedding Of</h3>
-        <h1 class="section-title animate-up" style="color: white; animation-delay: 0.2s;">Tiara & Jati</h1>
+        <h1 class="section-title animate-up" style="color: white; animation-delay: 0.2s;">Atssil & Anggito</h1>
         
         <div class="guest-tag-box animate-up" style="animation-delay: 0.4s;">
             <p>Kepada Yth. Bapak/Ibu/Saudara/i</p>
@@ -389,6 +497,7 @@
         </button>
     </div>
 
+    <!-- ================= 2. MAIN HERO ================= -->
     <section id="main-hero">
         <div class="bg-slider">
             <div class="slide"></div>
@@ -397,7 +506,7 @@
         </div>
         
         <p class="subtitle animate-up">The Wedding Of</p>
-        <h1 class="section-title animate-up" style="color: white; text-shadow: 2px 2px 15px rgba(0,0,0,0.4);">Tiara & Jati</h1>
+        <h1 class="section-title animate-up" style="color: white; text-shadow: 2px 2px 15px rgba(0,0,0,0.4);">Atssil & Anggito</h1>
         
         <div class="countdown animate-up" id="countdown-wrapper">
             <div class="cd-box"><span id="days">00</span><small>Days</small></div>
@@ -407,6 +516,7 @@
         </div>
     </section>
 
+    <!-- ================= 3. INTRO ================= -->
     <section class="section-pad text-center">
         <div class="container">
             <h2 class="section-title animate-up" style="font-size: 3.2rem; color: var(--accent);">Assalamu'alaikum wr. wb.</h2>
@@ -416,68 +526,73 @@
 
             <div class="circle-slider-outer animate-up">
                 <div class="circle-marquee-track">
-                    <img src="https://picsum.photos/300/300?random=41" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=42" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=43" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=44" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=45" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=46" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=47" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=48" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=49" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=50" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=41" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=42" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=43" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=44" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=45" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=46" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=47" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=48" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=49" class="sepia-effect" alt="prewed">
-                    <img src="https://picsum.photos/300/300?random=50" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/atsil-223.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/atsil-230.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/atsil-324.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/JFRL9419.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/JFRL9596.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/JFRL9314.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/JFRL9525.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/atsil-228.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/JFRL9419.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/atsil-231.jpg" class="sepia-effect" alt="prewed">
+                    <!-- Duplicate -->
+                    <img src="Foto_prewed/atsil-223.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/atsil-230.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/atsil-324.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/JFRL9419.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/JFRL9596.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/JFRL9314.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/JFRL9525.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/atsil-228.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/JFRL9419.jpg" class="sepia-effect" alt="prewed">
+                    <img src="Foto_prewed/atsil-231.jpg" class="sepia-effect" alt="prewed">
                 </div>
             </div>
         </div>
     </section>
 
+    <!-- ================= 4. BRIDE & GROOM PROFILE ================= -->
     <section class="section-pad container" style="padding-top: 0;">
         <h1 class="text-center section-title animate-up">Bride & Groom</h1>
         <div class="animate-up" style="width: 50px; height: 1px; background: var(--accent); margin: 0 auto 40px;"></div>
         
         <div class="couple-grid animate-up">
+            <!-- BRIDE -->
             <div class="mempelai-profile">
                 <div class="side-slider-container">
                     <div class="side-track">
-                        <img src="https://picsum.photos/400/400?random=51" alt="Tiara 1">
-                        <img src="https://picsum.photos/400/400?random=52" alt="Tiara 2">
+                        <img src="Foto_prewed/JFRL9348.jpg" alt="Tiara 1">
+                        <img src="Foto_prewed/atsil-223.jpg" alt="Tiara 2">
                     </div>
                 </div>
                 <span style="color: var(--accent); letter-spacing: 3px; font-size: 0.85rem; text-transform: uppercase; display: block; margin-bottom: 5px;">The Bride</span>
-                <h2 class="section-title" style="font-size: 2.6rem; margin-bottom: 6px;">Tiara Terang Bintang, S.E</h2>
-                <p>Putri Pertama dari Bapak Sutan Antonio & Ibu Mawar Semerbak</p>
-                <a href="#" class="btn"><i class="fab fa-instagram" style="margin-right: 5px;"></i> Instagram</a>
+                <h2 class="section-title" style="font-size: 2.6rem; margin-bottom: 6px;">Atssil Revinda Kharisma Amin, S.M</h2>
+                <p>Putri Pertama dari Bapak Amin Rais & Ibu Nur Imamah</p>
+                <a href="https://www.instagram.com/rvdaaa__/" class="btn"><i class="fab fa-instagram" style="margin-right: 5px;"></i> Instagram</a>
             </div>
             
             <div class="ampersand-divider animate-up">
                 <h1 style="font-family: var(--font-serif); font-size: 4rem; color: var(--accent); opacity: 0.5; margin: 0;">&</h1>
             </div>
 
+            <!-- GROOM -->
             <div class="mempelai-profile">
                 <div class="side-slider-container">
                     <div class="side-track">
-                        <img src="https://picsum.photos/400/400?random=53" alt="Groom 1">
-                        <img src="https://picsum.photos/400/400?random=54" alt="Groom 2">
+                        <img src="Foto_prewed/JFRL9319.jpg" alt="Groom 1">
+                        <img src="Foto_prewed/atsil-329.jpg" alt="Groom 2">
                     </div>
                 </div>
                 <span style="color: var(--accent); letter-spacing: 3px; font-size: 0.85rem; text-transform: uppercase; display: block; margin-bottom: 5px;">The Groom</span>
-                <h2 class="section-title" style="font-size: 2.6rem; margin-bottom: 6px;">Jati Alamsyah, S.T</h2>
-                <p>Putra Pertama dari Bapak Sandi Alamsyah & Ibu Melati</p>
-                <a href="#" class="btn"><i class="fab fa-instagram" style="margin-right: 5px;"></i> Instagram</a>
+                <h2 class="section-title" style="font-size: 2.6rem; margin-bottom: 6px;">Anggito Suryo Baskoro, S.Tr.Kom</h2>
+                <p>Putra Pertama dari Bapak Achmad Rahmadi, ST & Ibu Sapartina</p>
+                <a href="https://www.instagram.com/anggitosuryo28/" class="btn"><i class="fab fa-instagram" style="margin-right: 5px;"></i> Instagram</a>
             </div>
         </div>
     </section>
 
+    <!-- ================= SURAH AR-RUM ================= -->
     <section class="arrum-container animate-up">
         <div class="arrum-box">
             <h3 class="section-title" style="font-size: 2.4rem; color: var(--accent); margin-bottom: 20px;">QS. Ar-Rum Ayat 21</h3>
@@ -487,6 +602,7 @@
         </div>
     </section>
 
+    <!-- ================= 5. WEDDING EVENTS ================= -->
     <section id="events-section" class="section-pad container text-center">
         <div class="we-section-bg">
             <div class="we-slide"></div>
@@ -499,23 +615,24 @@
         <div class="event-flex animate-up">
             <div class="event-inner-card vintage-frame">
                 <h3 style="font-family: var(--font-serif); font-size: 2.5rem; color: var(--accent); margin-bottom: 12px;">Akad Nikah</h3>
-                <p class="date-text">MINGGU, 11 JUNI 2027</p>
-                <p class="time-text">Pukul 08.00 - 09.00 WIB</p>
-                <p style="font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; color: var(--primary-text);">Masjid Ahmad Dahlan</p>
-                <p style="font-size: 0.85rem; color: #6e6456; margin-bottom: 25px;">Jl. Brawijaya, Bantul, D.I Yogyakarta</p>
-                <a href="https://maps.google.com" target="_blank" class="btn" style="font-size: 0.75rem;"><i class="fas fa-map-marked-alt"></i> Penunjuk Lokasi</a>
+                <p class="date-text">MINGGU, 23 Agustus 2026</p>
+                <p class="time-text">Pukul 09.00 - 10.00 WIB</p>
+                <p style="font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; color: var(--primary-text);">Kediaman Mempelai Wanita</p>
+                <p style="font-size: 0.85rem; color: #6e6456; margin-bottom: 25px;">Jl. Nogosromo, RT.1/RW.1, Dusun Kojuk, Desa Belimbing, Besuki, Kab. Situbondo</p>
+                <a href="https://maps.app.goo.gl/v254N9DsF1aAJJJq6" target="_blank" class="btn" style="font-size: 0.75rem;"><i class="fas fa-map-marked-alt"></i> Penunjuk Lokasi</a>
             </div>
             <div class="event-inner-card vintage-frame">
                 <h3 style="font-family: var(--font-serif); font-size: 2.5rem; color: var(--accent); margin-bottom: 12px;">Resepsi</h3>
-                <p class="date-text">MINGGU, 11 JUNI 2027</p>
-                <p class="time-text">Pukul 10.00 - 13.00 WIB</p>
-                <p style="font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; color: var(--primary-text);">Gedung Serbaguna UMY</p>
-                <p style="font-size: 0.85rem; color: #6e6456; margin-bottom: 25px;">Jl. Brawijaya, Bantul, D.I Yogyakarta</p>
-                <a href="https://maps.google.com" target="_blank" class="btn" style="font-size: 0.75rem;"><i class="fas fa-map-marked-alt"></i> Penunjuk Lokasi</a>
+                <p class="date-text">MINGGU, 23 Agustus 2026</p>
+                <p class="time-text">Pukul 13.00 - 16.00 WIB</p>
+                <p style="font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; color: var(--primary-text);">Kediaman Mempelai Wanita</p>
+                <p style="font-size: 0.85rem; color: #6e6456; margin-bottom: 25px;">Jl. Nogosromo, RT.1/RW.1, Dusun Kojuk, Desa Belimbing, Besuki, Kab. Situbondo</p>
+                <a href="https://maps.app.goo.gl/v254N9DsF1aAJJJq6" target="_blank" class="btn" style="font-size: 0.75rem;"><i class="fas fa-map-marked-alt"></i> Penunjuk Lokasi</a>
             </div>
         </div>
     </section>
 
+    <!-- ================= 6. OUR STORY SECTION ================= -->
     <section id="story-section">
         <div class="story-faint-slider">
             <div class="faint-slide"></div>
@@ -525,9 +642,9 @@
         <div class="story-box-layout animate-up">
             <div class="story-photo-left">
                 <div class="vertical-track">
-                    <img src="https://picsum.photos/600/800?random=61" alt="st1">
-                    <img src="https://picsum.photos/600/800?random=62" alt="st2">
-                    <img src="https://picsum.photos/600/800?random=63" alt="st3">
+                    <img src="Foto_prewed/atsil-221.jpg" alt="st1">
+                    <img src="Foto_prewed/JFRL9553.jpg" alt="st2">
+                    <img src="Foto_prewed/atsil-230.jpg" alt="st3">
                 </div>
             </div>
             
@@ -568,6 +685,7 @@
         </div>
     </section>
 
+    <!-- ================= 7. GALLERY SECTION ================= -->
     <section id="gallery-section" class="text-center">
         <h1 class="section-title animate-up">Our Gallery</h1>
         <div class="animate-up" style="width: 50px; height: 1px; background: var(--accent); margin: 0 auto 30px;"></div>
@@ -601,6 +719,7 @@
                     <img src="https://picsum.photos/300/200?random=140" alt="Thumb 10">
                     <img src="https://picsum.photos/300/200?random=141" alt="Thumb 11">
                     <img src="https://picsum.photos/300/200?random=142" alt="Thumb 12">
+                    <!-- Duplikasi -->
                     <img src="https://picsum.photos/300/200?random=131" alt="Thumb 1">
                     <img src="https://picsum.photos/300/200?random=132" alt="Thumb 2">
                     <img src="https://picsum.photos/300/200?random=133" alt="Thumb 3">
@@ -618,6 +737,7 @@
         </div>
     </section>
 
+    <!-- ================= 8. WEDDING GIFT SECTION ================= -->
     <section class="section-pad container text-center" style="padding-top: 0; margin-top: 50px;">
         <h1 class="section-title animate-up">Wedding Gift</h1>
         
@@ -633,9 +753,7 @@
             <div class="gift-collapse-wrapper" id="gift-accordion-body">
                 <div class="gift-solid-box">
                     
-                    <div class="gift-bank-logo bca">
-                        <span>BCA</span>
-                    </div>
+                    <div class="gift-bank-logo bca"><span>BCA</span></div>
                     <div class="gift-info-text">
                         BCA - 123 456 789 10<br>
                         TIARA TERANG BINTANG
@@ -646,9 +764,7 @@
                     
                     <div class="gift-divider"></div>
                     
-                    <div class="gift-bank-logo bni">
-                        <span>BNI</span>
-                    </div>
+                    <div class="gift-bank-logo bni"><span>BNI</span></div>
                     <div class="gift-info-text">
                         BNI - 098 765 432 11<br>
                         JATI ALAMSYAH
@@ -677,68 +793,94 @@
         </div>
     </section>
 
-    <section class="section-pad container text-center" style="padding-top: 0;">
-        <h1 class="section-title animate-up">Konfirmasi Kehadiran</h1>
-        <p class="animate-up" style="color: #6e6456; margin-bottom: 20px; font-size: 0.95rem;">Mohon konfirmasikan kehadiran Anda melalui formulir RSVP dibawah ini.</p>
-        
-        <div class="rsvp-split-container animate-up">
-            <div class="rsvp-photo-slider-side">
-                <div class="rsvp-track">
-                    <img src="https://picsum.photos/500/800?random=95" alt="RSVP Prewedding 1">
-                    <img src="https://picsum.photos/500/800?random=96" alt="RSVP Prewedding 2">
-                </div>
-            </div>
-            
-            <div class="rsvp-form-side">
+    <!-- ================= 9. REVISED RSVP SECTION (SESUAI GAMBAR BARU) ================= -->
+    <section class="rsvp-section-wrapper">
+        <div class="container text-center animate-up">
+            <h1 class="rsvp-header-title">Ucapan Doa Restu</h1>
+            <p class="rsvp-header-desc">
+                Ucapkan Selamat dan Doa Restu Kepada Mempelai Untuk Hari Bahagia Mereka. Tekan Logo Ucapan Untuk Tampilkan atau Sembunyikan Ucapan.
+            </p>
+
+            <div class="rsvp-main-container">
                 <form id="weddingRsvpForm">
-                    <div class="form-field-group">
-                        <input type="text" id="guest_input_name" class="form-input-element" required placeholder="Nama Lengkap Anda *">
-                    </div>
-                    <div class="form-field-group">
-                        <select id="guest_input_status" class="form-input-element" required>
-                            <option value="" disabled selected>Konfirmasi Kehadiran *</option>
-                            <option value="Hadir">Hadir</option>
-                            <option value="Tidak Hadir">Tidak Hadir</option>
-                        </select>
-                    </div>
-                    <div class="form-field-group">
-                        <textarea id="guest_input_msg" class="form-input-element" rows="4" required placeholder="Tulis ungkapan doa restu dan ucapan hangat... *"></textarea>
-                    </div>
-                    <button type="submit" class="btn" style="width: 100%; background: var(--primary-text); color: white; border: none; padding: 16px;">Kirim Ucapan / RSVP</button>
+                    <input type="text" id="guest_input_name" class="rsvp-input" required placeholder="Nama">
+                    
+                    <!-- Form Status Kehadiran Tetap Dipertahankan Sesuai Request -->
+                    <select id="guest_input_status" class="rsvp-input" required>
+                        <option value="" disabled selected>Konfirmasi Kehadiran</option>
+                        <option value="Hadir">Hadir</option>
+                        <option value="Tidak Hadir">Tidak Hadir</option>
+                        <option value="Tentative">Tentative</option>
+                    </select>
+                    
+                    <textarea id="guest_input_msg" class="rsvp-input" rows="3" required placeholder="Ucapan"></textarea>
+                    <button type="submit" class="btn-rsvp-kirim">Kirim</button>
                 </form>
 
-                <div id="konfirmasi-area">
-                    <div class="guest-comment-card">
-                        <div class="comment-meta-header">
-                            <strong>Aris & Keluarga</strong>
-                            <span class="status-badge">Hadir</span>
+                <!-- Daftar Komentar akan Muncul Disini -->
+                <div id="konfirmasi-area" class="comment-list-area">
+                    
+                    <!-- STATIC DUMMY DATA SEBAGAI CONTOH (Sesuai Referensi Gambar) -->
+                    <!-- 
+                       PENTING: Agar saat dihosting komentar benar-benar terlihat oleh *semua tamu*, 
+                       Anda WAJIB menghubungkan form ini ke Backend (seperti Google Sheets API, Firebase, dsb).
+                       Skrip di bawah hanya melakukan simulasi penambahan secara *client-side* (sementara).
+                    -->
+                    <div class="comment-item">
+                        <div class="comment-name-row">
+                            <div class="comment-name">Vian</div>
+                            <!-- Centang Hijau / Hadir -->
+                            <span class="status-badge-modern status-hadir"><i class="fas fa-check"></i> Hadir</span>
                         </div>
-                        <p style="font-size: 0.92rem; color: #5a5247;">Barakallahulakuma wajama'a bainakuma fii khair! Lancar sampai hari besar Tiara dan Jati!</p>
-                    </div>
-                    <div class="guest-comment-card">
-                        <div class="comment-meta-header">
-                            <strong>Dinda Kirana</strong>
-                            <span class="status-badge absent">Tidak Hadir</span>
+                        <div class="comment-text">Selamat dan keren</div>
+                        <div class="comment-meta">
+                            <i class="far fa-clock"></i> 1 minggu, 4 hari lalu <span class="comment-reply-btn">Reply</span>
                         </div>
-                        <p style="font-size: 0.92rem; color: #5a5247;">Selamat atas pernikahannya ya! Maaf berhalangan hadir karena ada tugas luar kota, titip doa terbaik.</p>
                     </div>
+                    
+                    <div class="comment-item">
+                        <div class="comment-name-row">
+                            <div class="comment-name">.d</div>
+                            <!-- Strip Abu / Tentative -->
+                            <span class="status-badge-modern status-tentative"><i class="fas fa-minus"></i> Tentative</span>
+                        </div>
+                        <div class="comment-text">selamat</div>
+                        <div class="comment-meta">
+                            <i class="far fa-clock"></i> 3 minggu lalu <span class="comment-reply-btn">Reply</span>
+                        </div>
+                    </div>
+
+                    <div class="comment-item">
+                        <div class="comment-name-row">
+                            <div class="comment-name">Y</div>
+                            <!-- Silang Merah / Tidak Hadir -->
+                            <span class="status-badge-modern status-tidak"><i class="fas fa-times"></i> Tidak Hadir</span>
+                        </div>
+                        <div class="comment-text">Ga bisa hadir bro sibuk</div>
+                        <div class="comment-meta">
+                            <i class="far fa-clock"></i> 4 minggu lalu <span class="comment-reply-btn">Reply</span>
+                        </div>
+                    </div>
+                    
                 </div>
             </div>
         </div>
     </section>
 
-    <section class="section-pad container text-center pray-section">
-        <h1 style="font-family: var(--font-display); font-style: italic; font-size: 3.5rem; margin-bottom: 30px; color: var(--primary-text);" class="animate-up">Doakan kami</h1>
+    <!-- ================= 10. REVISED DOAKAN KAMI (FONT KECIL & MENARIK) ================= -->
+    <section class="pray-section text-center">
+        <h1 class="pray-title-beautiful animate-up">Doa & Harapan</h1>
         
-        <p class="animate-up" style="font-size: 1.15rem; line-height: 1.8; color: var(--primary-text); max-width: 800px; margin: 0 auto 30px;">
+        <p class="pray-content-text animate-up" style="margin-bottom: 20px;">
             “Semoga Allah menghimpun yang terserak dari keduanya, memberkati mereka berdua dan kiranya Allah meningkatkan kualitas keturunan mereka, menjadikannya pembuka pintu rahmat, sumber ilmu dan hikmah serta pemberi rasa aman bagi umat.”
         </p>
         
-        <p class="animate-up" style="font-size: 1.05rem; color: var(--primary-text); max-width: 800px; margin: 0 auto;">
+        <p class="pray-content-text animate-up" style="font-style: italic;">
             (Doa Nabi Muhammad SAW, pada pernikahan putrinya Fatimah Azzahra dengan Ali Bin Abi Thalib)
         </p>
     </section>
 
+    <!-- ================= 11. CLOSING SECTION ================= -->
     <section id="closing-section">
         <div class="closing-scroll-bg"></div>
         <div class="closing-gradient-overlay"></div>
@@ -761,14 +903,16 @@
         </div>
     </section>
 
+    <!-- ================= AUDIO RESOURCE PLAYER ================= -->
     <audio id="weddingBgMusic" loop>
-        <source src="https://cdn.pixabay.com/download/audio/2022/01/18/audio_d0a13f69d2.mp3?filename=beautiful-wedding-piano-and-strings-13009.mp3" type="audio/mpeg">
+        <source src="Nuca-masaindah.mp3" type="audio/mpeg">
     </audio>
     
     <button class="music-control-widget paused" id="music-trigger-btn" onclick="toggleWeddingMusic()">
         <i class="fas fa-compact-disc"></i>
     </button>
 
+    <!-- ================= JAVASCRIPT EXECUTION LOGIC ================= -->
     <script>
         // INIT: Ambil nama tamu dari parameter URL (?to=Nama)
         const parsedUrlParams = new URLSearchParams(window.location.search);
@@ -811,7 +955,7 @@
         }
 
         // ACT: Countdown Timer Engine
-        const eventExecutionDate = new Date("Jun 11, 2027 08:00:00").getTime();
+        const eventExecutionDate = new Date("August 23, 2026 08:00:00").getTime();
         const runCountdownClock = setInterval(function() {
             const currentSystemTime = new Date().getTime();
             const timeDifference = eventExecutionDate - currentSystemTime;
@@ -853,30 +997,114 @@
             });
         }
 
-        // ACT: Handle RSVP Form
-        document.getElementById('weddingRsvpForm').addEventListener('submit', function(event) {
-            event.preventDefault();
-            const extractedName = document.getElementById('guest_input_name').value;
-            const extractedStatus = document.getElementById('guest_input_status').value;
-            const extractedMsg = document.getElementById('guest_input_msg').value;
-            
-            let applyBadgeStyle = "status-badge";
-            if(extractedStatus === "Tidak Hadir") applyBadgeStyle += " absent";
+        // ==========================================================
+        // ACT: SISTEM RSVP TERHUBUNG KE GOOGLE SHEETS (API BACKEND)
+        // ==========================================================
+        
+        // PASTE URL APLIKASI WEB DARI GOOGLE SCRIPT DI BAWAH INI:
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbyUaY1Rp_1GSn7UsRt4UZmFIDswsam5OyTxvbMA-KW-yrKpq4VH3iSetIRofh2reH_asA/exec'; 
 
-            const commentAreaContainer = document.getElementById('konfirmasi-area');
-            const newlyCreatedBoxElement = document.createElement('div');
-            newlyCreatedBoxElement.className = 'guest-comment-card animate-up in-view';
-            newlyCreatedBoxElement.innerHTML = `
-                <div class="comment-meta-header">
-                    <strong>${extractedName}</strong>
-                    <span class="${applyBadgeStyle}">${extractedStatus}</span>
-                </div>
-                <p style="font-size: 0.92rem; color: #5a5247;">${extractedMsg}</p>
-            `;
+        const formRsvp = document.getElementById('weddingRsvpForm');
+        const commentAreaContainer = document.getElementById('konfirmasi-area');
+
+        // Fungsi Memuat Komentar dari Database
+        function loadComments() {
+            commentAreaContainer.innerHTML = '<p style="color:#888; text-align:center; padding: 20px;">Memuat ucapan...</p>';
             
-            commentAreaContainer.insertBefore(newlyCreatedBoxElement, commentAreaContainer.firstChild);
-            document.getElementById('guest_input_msg').value = "";
-            alert("Terima kasih atas konfirmasi RSVP dan ucapan doa restu Anda!");
+            fetch(SCRIPT_URL)
+                .then(response => response.json())
+                .then(data => {
+                    commentAreaContainer.innerHTML = ''; // Bersihkan loading
+                    
+                    if (data.length === 0) {
+                        commentAreaContainer.innerHTML = '<p style="color:#888; text-align:center; padding: 20px;">Jadilah yang pertama memberikan ucapan!</p>';
+                        return;
+                    }
+
+                    data.forEach(item => {
+                        let badgeClass = "status-badge-modern ";
+                        let badgeIcon = "";
+                        
+                        if (item.status === "Hadir") {
+                            badgeClass += "status-hadir";
+                            badgeIcon = '<i class="fas fa-check"></i>';
+                        } else if (item.status === "Tidak Hadir") {
+                            badgeClass += "status-tidak";
+                            badgeIcon = '<i class="fas fa-times"></i>';
+                        } else {
+                            badgeClass += "status-tentative";
+                            badgeIcon = '<i class="fas fa-minus"></i>';
+                        }
+
+                        // Format Tanggal
+                        const dateObj = new Date(item.waktu);
+                        const formattedDate = dateObj.toLocaleDateString('id-ID', {day: 'numeric', month: 'short', year: 'numeric'});
+
+                        const commentElement = document.createElement('div');
+                        commentElement.className = 'guest-comment-card animate-up in-view';
+                        commentElement.style.cssText = "background: #fdfdfd; padding: 18px 20px; border-radius: 12px; margin-bottom: 12px; border: 1px solid #e1dbcf; border-left: 4px solid var(--accent);";
+                        
+                        commentElement.innerHTML = `
+                            <div class="comment-name-row" style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+                                <div style="font-family:var(--font-sans); font-weight:700; color:#726048; font-size:1.05rem;">${item.nama}</div>
+                                <span class="${badgeClass}">${badgeIcon} ${item.status}</span>
+                            </div>
+                            <div style="font-family:var(--font-sans); color:#5a5a5a; font-size:0.95rem; line-height:1.5; margin-bottom:8px;">${item.ucapan}</div>
+                            <div style="font-family:var(--font-sans); font-size:0.75rem; color:#888;">
+                                <i class="far fa-clock"></i> ${formattedDate}
+                            </div>
+                        `;
+                        commentAreaContainer.appendChild(commentElement);
+                    });
+                })
+                .catch(error => {
+                    console.error('Error fetching data:', error);
+                    commentAreaContainer.innerHTML = '<p style="color:red; text-align:center; padding: 20px;">Gagal memuat ucapan. Silakan periksa koneksi internet Anda.</p>';
+                });
+        }
+
+        // Panggil fungsi memuat komentar saat website pertama kali dibuka
+        document.addEventListener("DOMContentLoaded", loadComments);
+
+        // Fungsi Mengirim Komentar ke Database
+        formRsvp.addEventListener('submit', function(event) {
+            event.preventDefault();
+            
+            const btnSubmit = this.querySelector('button[type="submit"]');
+            const originalBtnText = btnSubmit.innerHTML;
+            
+            // Ubah tombol jadi "Mengirim..."
+            btnSubmit.innerHTML = 'Mengirim... <i class="fas fa-spinner fa-spin"></i>';
+            btnSubmit.disabled = true;
+
+            const formData = {
+                nama: document.getElementById('guest_input_name').value,
+                status: document.getElementById('guest_input_status').value,
+                ucapan: document.getElementById('guest_input_msg').value
+            };
+
+            fetch(SCRIPT_URL, {
+                method: 'POST',
+                // PENTING: Gunakan text/plain untuk menghindari masalah CORS di Google Script
+                headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+                body: JSON.stringify(formData)
+            })
+            .then(response => response.json())
+            .then(data => {
+                alert("Terima kasih atas konfirmasi RSVP dan ucapan doa restu Anda!");
+                formRsvp.reset();
+                btnSubmit.innerHTML = originalBtnText;
+                btnSubmit.disabled = false;
+                
+                // Refresh daftar komentar agar komentar baru langsung muncul
+                loadComments(); 
+            })
+            .catch(error => {
+                console.error('Error submitting data:', error);
+                alert("Terjadi kesalahan. Gagal mengirim ucapan, silakan coba lagi nanti.");
+                btnSubmit.innerHTML = originalBtnText;
+                btnSubmit.disabled = false;
+            });
         });
 
         // ACT: Kontrol Background Musik
