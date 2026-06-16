@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="The Wedding of Atssil & Anggito">
+    <title>The Wedding of Atssil & Anggito</title>
+    
+    <!-- Preconnect & Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400;1,600&family=Dancing+Script:wght@600&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;1,400&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="preload" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"></noscript>
+    
+    <!-- MENGHUBUNGKAN FILE CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- ================= 1. COVER ================= -->
+    <div id="cover-screen">
+        <div class="bg-slider">
+            <div class="slide"></div>
+            <div class="slide"></div>
+            <div class="slide"></div>
+        </div>
+        
+        <h3 class="animate-up">The Wedding Of</h3>
+        <h1 class="section-title animate-up" style="color: white; animation-delay: 0.2s;">Atssil & Anggito</h1>
+        
+        <div class="guest-tag-box animate-up" style="animation-delay: 0.4s;">
+            <p>Kepada Yth. Bapak/Ibu/Saudara/i</p>
+            <h2 id="guest-name">Nama Tamu Undangan</h2>
+        </div>
+
+        <button class="btn animate-up" style="color: #fff; border-color: #fff; animation-delay: 0.6s;" onclick="openInvitation()">
+            <i class="envelope-icon far fa-envelope-open" style="margin-right: 8px;"></i> Buka Undangan
+        </button>
+    </div>
+
+    <!-- ================= 2. MAIN HERO ================= -->
+    <section id="main-hero">
+        <div class="bg-slider">
+            <div class="slide"></div>
+            <div class="slide"></div>
+            <div class="slide"></div>
+        </div>
+        
+        <p class="subtitle animate-up">The Wedding Of</p>
+        <h1 class="section-title animate-up" style="color: white; text-shadow: 2px 2px 15px rgba(0,0,0,0.4);">Atssil & Anggito</h1>
+        
+        <div class="countdown animate-up" id="countdown-wrapper">
+            <div class="cd-box"><span id="days">00</span><small>Days</small></div>
+            <div class="cd-box"><span id="hours">00</span><small>Hours</small></div>
+            <div class="cd-box"><span id="minutes">00</span><small>Mins</small></div>
+            <div class="cd-box"><span id="seconds">00</span><small>Secs</small></div>
+        </div>
+    </section>
+
+    <!-- ================= 3. INTRO ================= -->
+    <section class="section-pad text-center">
+        <div class="container">
+            <h2 class="section-title animate-up" style="font-size: 3.2rem; color: var(--accent);">Assalamu'alaikum wr. wb.</h2>
+            <p class="intro-passage animate-up">
+                Segala Puji Bagi Allah SWT yang telah menjadikan hamba-Nya hidup berpasang-pasangan. Dengan memohon Ridho, Rahmat, dan Berkah Allah SWT, kami bermaksud untuk mengundang Bapak/Ibu/Saudara/i dalam acara pernikahan kami.
+            </p>
+
+            <div class="circle-slider-outer animate-up">
+                <div class="circle-marquee-track">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646602/atsil-223_rsbc4v.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646602/atsil-230_voc7uu.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646602/atsil-324_d7ebt2.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646605/JFRL9419_rop6gw.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646607/JFRL9596_n2p9we.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646605/JFRL9314_o5a4d0.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646606/JFRL9525_xbf1tk.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646603/atsil-228_buuvxs.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646605/JFRL9419_rop6gw.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646603/atsil-231_bbvd3d.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646602/atsil-223_rsbc4v.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646602/atsil-230_voc7uu.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646602/atsil-324_d7ebt2.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646605/JFRL9419_rop6gw.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646607/JFRL9596_n2p9we.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646605/JFRL9314_o5a4d0.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646606/JFRL9525_xbf1tk.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646603/atsil-228_buuvxs.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646605/JFRL9419_rop6gw.jpg" class="sepia-effect" alt="prewed">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646603/atsil-231_bbvd3d.jpg" class="sepia-effect" alt="prewed">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 4. BRIDE & GROOM PROFILE ================= -->
+    <section class="section-pad container" style="padding-top: 0;">
+        <h1 class="text-center section-title animate-up">Bride & Groom</h1>
+        <div class="animate-up" style="width: 50px; height: 1px; background: var(--accent); margin: 0 auto 40px;"></div>
+        
+        <div class="couple-grid animate-up">
+            <!-- BRIDE -->
+            <div class="mempelai-profile">
+                <div class="side-slider-container">
+                    <div class="side-track">
+                        <img loading="lazy" src="Foto_Prewed/JFRL9348.jpg" alt="Tiara 1">
+                        <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646602/atsil-223_rsbc4v.jpg" alt="Tiara 2">
+                    </div>
+                </div>
+                <span style="color: var(--accent); letter-spacing: 3px; font-size: 0.85rem; text-transform: uppercase; display: block; margin-bottom: 5px;">The Bride</span>
+                <h2 class="section-title" style="font-size: 2.6rem; margin-bottom: 6px;">Atssil Revinda Kharisma Amin, S.M</h2>
+                <p>Putri Pertama dari Bapak Rais Amin & Ibu Nur Imamah</p>
+                <a href="https://www.instagram.com/rvdaaa__/" target="_blank" class="btn"><i class="fab fa-instagram" style="margin-right: 5px;"></i> Instagram</a>
+            </div>
+            
+            <div class="ampersand-divider animate-up">
+                <h1 style="font-family: var(--font-serif); font-size: 4rem; color: var(--accent); opacity: 0.5; margin: 0;">&</h1>
+            </div>
+
+            <!-- GROOM -->
+            <div class="mempelai-profile">
+                <div class="side-slider-container">
+                    <div class="side-track">
+                        <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646604/JFRL9319_r6ds8v.jpg" alt="Groom 1">
+                        <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646608/atsil-329_rbhmdz.jpg" alt="Groom 2">
+                    </div>
+                </div>
+                <span style="color: var(--accent); letter-spacing: 3px; font-size: 0.85rem; text-transform: uppercase; display: block; margin-bottom: 5px;">The Groom</span>
+                <h2 class="section-title" style="font-size: 2.6rem; margin-bottom: 6px;">Anggito Suryo Baskoro, S.Tr.Kom</h2>
+                <p>Putra Pertama dari Bapak Achmad Rahmadi, ST & Ibu Sapartina</p>
+                <a href="https://www.instagram.com/anggitosuryo28/" target="_blank" class="btn"><i class="fab fa-instagram" style="margin-right: 5px;"></i> Instagram</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= SURAH AR-RUM ================= -->
+    <section class="arrum-container animate-up">
+        <div class="arrum-box">
+            <h3 class="section-title" style="font-size: 2.4rem; color: var(--accent); margin-bottom: 20px;">QS. Ar-Rum Ayat 21</h3>
+            <p class="arrum-translation">
+                "Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir."
+            </p>
+        </div>
+    </section>
+
+    <!-- ================= 5. WEDDING EVENTS ================= -->
+    <section id="events-section" class="section-pad container text-center">
+        <div class="we-section-bg">
+            <div class="we-slide"></div>
+            <div class="we-slide"></div>
+        </div>
+
+        <h1 class="section-title animate-up" style="position:relative; z-index:1;">Wedding Event</h1>
+        <div class="animate-up" style="width: 50px; height: 1px; background: var(--accent); margin: 0 auto 40px; position:relative; z-index:1;"></div>
+        
+        <div class="event-flex animate-up">
+            <div class="event-inner-card vintage-frame">
+                <h3 style="font-family: var(--font-serif); font-size: 2.5rem; color: var(--accent); margin-bottom: 12px;">Akad Nikah</h3>
+                <p class="date-text">MINGGU, 23 Agustus 2026</p>
+                <p class="time-text">Pukul 09.00 - 10.00 WIB</p>
+                <p style="font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; color: var(--primary-text);">Kediaman Mempelai Wanita</p>
+                <p style="font-size: 0.85rem; color: #6e6456; margin-bottom: 25px;">Jl. Nogosromo, RT.1/RW.1, Dusun Kojuk, Desa Belimbing, Besuki, Kab. Situbondo</p>
+                <a href="https://maps.app.goo.gl/v254N9DsF1aAJJJq6" target="_blank" class="btn" style="font-size: 0.75rem;"><i class="fas fa-map-marked-alt"></i> Penunjuk Lokasi</a>
+            </div>
+            <div class="event-inner-card vintage-frame">
+                <h3 style="font-family: var(--font-serif); font-size: 2.5rem; color: var(--accent); margin-bottom: 12px;">Resepsi</h3>
+                <p class="date-text">MINGGU, 23 Agustus 2026</p>
+                <p class="time-text">Pukul 13.00 - 16.00 WIB</p>
+                <p style="font-weight: 600; font-size: 0.95rem; margin-bottom: 4px; color: var(--primary-text);">Kediaman Mempelai Wanita</p>
+                <p style="font-size: 0.85rem; color: #6e6456; margin-bottom: 25px;">Jl. Nogosromo, RT.1/RW.1, Dusun Kojuk, Desa Belimbing, Besuki, Kab. Situbondo</p>
+                <a href="https://maps.app.goo.gl/v254N9DsF1aAJJJq6" target="_blank" class="btn" style="font-size: 0.75rem;"><i class="fas fa-map-marked-alt"></i> Penunjuk Lokasi</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 6. OUR STORY SECTION ================= -->
+    <section id="story-section">
+        <div class="story-faint-slider">
+            <div class="faint-slide"></div>
+            <div class="faint-slide"></div>
+        </div>
+        
+        <div class="story-box-layout animate-up">
+            <div class="story-photo-left">
+                <div class="vertical-track">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646383/atsil-221_cumqlt.jpg" alt="st1">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646607/JFRL9553_wzijhi.jpg" alt="st2">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646602/atsil-230_voc7uu.jpg" alt="st3">
+                </div>
+            </div>
+            
+            <div class="story-timeline-right">
+                <div class="timeline-spine">
+                    <div class="story-editorial-card">
+                        <div class="story-number-callout">01</div>
+                        <div class="story-body-content">
+                            <span class="story-date-tag">09 September 2016</span>
+                            <h4 style="font-family: var(--font-serif); font-size: 1.9rem; margin-bottom: 8px;">Awal Bertemu</h4>
+                            <p>Masa orientasi pengenalan kampus di Yogyakarta menjadi awal takdir kami saling dipertemukan sebagai mahasiswa baru.</p>
+                        </div>
+                    </div>
+
+                    <div class="story-editorial-card">
+                        <div class="story-number-callout">02</div>
+                        <div class="story-body-content">
+                            <span class="story-date-tag">12 Desember 2016</span>
+                            <h4 style="font-family: var(--font-serif); font-size: 1.9rem; margin-bottom: 8px;">Menjalin Hubungan</h4>
+                            <p>Komunikasi intensif yang berjalan hangat menuntun kami menemukan harmoni jiwa, hingga akhirnya sepakat mengikat komitmen bersama.</p>
+                        </div>
+                    </div>
+
+                    <div class="story-editorial-card">
+                        <div class="story-number-callout">03</div>
+                        <div class="story-body-content">
+                            <span class="story-date-tag">15 Januari 2023</span>
+                            <h4 style="font-family: var(--font-serif); font-size: 1.9rem; margin-bottom: 8px;">Pertunangan</h4>
+                            <p>Setelah bertahun-tahun saling membersamai dalam kedewasaan, kami melangkah mantap menuju proses pertunangan suci ini.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 7. GALLERY SECTION ================= -->
+    <section id="gallery-section" class="text-center">
+        <h1 class="section-title animate-up">Our Gallery</h1>
+        <div class="animate-up" style="width: 50px; height: 1px; background: var(--accent); margin: 0 auto 30px;"></div>
+        
+        <div class="gallery-wrapper animate-up">
+            <div class="video-container">
+                <iframe loading="lazy" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="Wedding Prewedding Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+            </div>
+
+            <div class="main-gallery-container">
+                <div class="main-gallery-track">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646383/atsil-221_cumqlt.jpg" alt="Prewedding 1">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646603/atsil-228_buuvxs.jpg" alt="Prewedding 2">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646603/atsil-231_bbvd3d.jpg" alt="Prewedding 3">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646606/JFRL9525_xbf1tk.jpg" alt="Prewedding 4">
+                    <img loading="lazy" src="https://res.cloudinary.com/ace12/image/upload/v1781646607/JFRL9596_n2p9we.jpg" alt="Prewedding 5">
+                </div>
+            </div>
+            
+            <div class="gallery-marquee-outer">
+                <div class="gallery-infinite-track">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=131" alt="Thumb 1">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=132" alt="Thumb 2">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=133" alt="Thumb 3">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=134" alt="Thumb 4">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=135" alt="Thumb 5">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=136" alt="Thumb 6">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=137" alt="Thumb 7">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=138" alt="Thumb 8">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=139" alt="Thumb 9">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=140" alt="Thumb 10">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=141" alt="Thumb 11">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=142" alt="Thumb 12">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=131" alt="Thumb 1">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=132" alt="Thumb 2">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=133" alt="Thumb 3">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=134" alt="Thumb 4">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=135" alt="Thumb 5">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=136" alt="Thumb 6">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=137" alt="Thumb 7">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=138" alt="Thumb 8">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=139" alt="Thumb 9">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=140" alt="Thumb 10">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=141" alt="Thumb 11">
+                    <img loading="lazy" src="https://picsum.photos/300/200?random=142" alt="Thumb 12">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 8. WEDDING GIFT SECTION ================= -->
+    <section class="section-pad container text-center" style="padding-top: 0; margin-top: 50px;">
+        <h1 class="section-title animate-up">Wedding Gift</h1>
+        
+        <p class="animate-up" style="max-width: 600px; margin: 0 auto 35px; color: var(--primary-text); font-size: 1rem; line-height: 1.6; font-weight: 500;">
+            Tanpa mengurangi rasa hormat kami bagi tamu yang ingin mengirimkan hadiah kepada kedua mempelai dapat mengirimkannya melalui:
+        </p>
+        
+        <div class="gift-container-outer animate-up">
+            <button class="btn-klik-disini" onclick="triggerGiftAccordion()">
+                KLIK DI SINI
+            </button>
+            
+            <div class="gift-collapse-wrapper" id="gift-accordion-body">
+                <div class="gift-solid-box">
+                    <div class="gift-bank-logo bca"><span>BCA</span></div>
+                    <div class="gift-info-text">BCA - 123 456 789 10<br>Anggito Suryo Baskoro</div>
+                    <button class="btn-salin-gift" onclick="copyTextData('12345678910', this, '')"><i class="far fa-copy"></i> Salin</button>
+                    
+                    <div class="gift-divider"></div>
+                    
+                    <div class="gift-bank-logo bni"><span>BNI</span></div>
+                    <div class="gift-info-text">BNI - 098 765 432 11<br>Atssil Revinda Kharisma Amin</div>
+                    <button class="btn-salin-gift" onclick="copyTextData('09876543211', this, '')"><i class="far fa-copy"></i> Salin</button>
+
+                    <div class="gift-divider"></div>
+
+                    <i class="fas fa-gifts gift-icon-large"></i>
+                    <div class="gift-info-text">ALAMAT PENGIRIMAN HADIAH FISIK<br>TIARA TERANG BINTANG</div>
+                    <div class="gift-info-text" style="font-weight: 500; font-size: 0.9rem;">Jl. Nogosromo, RT.1/RW.1, Dusun Kojuk, Desa Belimbing, Besuki, Kab. Situbondo<br>Besuki, Kab. Situbondo</div>
+                    <button class="btn-salin-gift" onclick="copyTextData('Jl. Nogosromo, RT.1/RW.1, Dusun Kojuk, Desa Belimbing, Besuki, Kab. Situbondo', this, '')"><i class="far fa-copy"></i> Salin</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 9. REVISED RSVP SECTION ================= -->
+    <section class="rsvp-section-wrapper">
+        <div class="container text-center animate-up">
+            <h1 class="rsvp-header-title">Ucapan Doa Restu</h1>
+            <p class="rsvp-header-desc">
+                Ucapkan Selamat dan Doa Restu Kepada Mempelai Untuk Hari Bahagia Mereka. Tekan Logo Ucapan Untuk Tampilkan atau Sembunyikan Ucapan.
+            </p>
+
+            <div class="rsvp-main-container">
+                <form id="weddingRsvpForm">
+                    <input type="text" id="guest_input_name" class="rsvp-input" required placeholder="Nama">
+                    
+                    <select id="guest_input_status" class="rsvp-input" required>
+                        <option value="" disabled selected>Konfirmasi Kehadiran</option>
+                        <option value="Hadir">Hadir</option>
+                        <option value="Tidak Hadir">Tidak Hadir</option>
+                        <option value="Tentative">Tentative</option>
+                    </select>
+                    
+                    <textarea id="guest_input_msg" class="rsvp-input" rows="3" required placeholder="Ucapan"></textarea>
+                    
+                    <div style="text-align: left;">
+                        <button type="submit" class="btn-rsvp-kirim">Kirim</button>
+                    </div>
+                </form>
+
+                <div id="konfirmasi-area" class="comment-list-area">
+                    <div class="comment-item">
+                        <div class="comment-name-row">
+                            <div class="comment-name">Vian</div>
+                            <span class="status-badge-modern status-hadir"><i class="fas fa-check"></i> Hadir</span>
+                        </div>
+                        <div class="comment-text">Selamat dan keren</div>
+                        <div class="comment-meta">
+                            <i class="far fa-clock"></i> 1 minggu, 4 hari lalu <span class="comment-reply-btn">Reply</span>
+                        </div>
+                    </div>
+                    
+                    <div class="comment-item">
+                        <div class="comment-name-row">
+                            <div class="comment-name">.d</div>
+                            <span class="status-badge-modern status-tentative"><i class="fas fa-minus"></i> Tentative</span>
+                        </div>
+                        <div class="comment-text">selamat</div>
+                        <div class="comment-meta">
+                            <i class="far fa-clock"></i> 3 minggu lalu <span class="comment-reply-btn">Reply</span>
+                        </div>
+                    </div>
+
+                    <div class="comment-item">
+                        <div class="comment-name-row">
+                            <div class="comment-name">Y</div>
+                            <span class="status-badge-modern status-tidak"><i class="fas fa-times"></i> Tidak Hadir</span>
+                        </div>
+                        <div class="comment-text">Ga bisa hadir bro sibuk</div>
+                        <div class="comment-meta">
+                            <i class="far fa-clock"></i> 4 minggu lalu <span class="comment-reply-btn">Reply</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= 10. DOAKAN KAMI ================= -->
+    <section class="pray-section text-center">
+        <h1 class="pray-title-beautiful animate-up">Doa & Harapan</h1>
+        
+        <p class="pray-content-text animate-up" style="margin-bottom: 20px;">
+            “Semoga Allah menghimpun yang terserak dari keduanya, memberkati mereka berdua dan kiranya Allah meningkatkan kualitas keturunan mereka, menjadikannya pembuka pintu rahmat, sumber ilmu dan hikmah serta pemberi rasa aman bagi umat.”
+        </p>
+        
+        <p class="pray-content-text animate-up" style="font-style: italic;">
+            (Doa Nabi Muhammad SAW, pada pernikahan putrinya Fatimah Azzahra dengan Ali Bin Abi Thalib)
+        </p>
+    </section>
+
+    <!-- ================= 11. CLOSING SECTION ================= -->
+    <section id="closing-section">
+        <div class="closing-scroll-bg"></div>
+        <div class="closing-gradient-overlay"></div>
+
+        <div class="closing-passage-box animate-up">
+            <p class="closing-top-text">Kami yang berbahagia</p>
+            <h1 class="closing-names">Atssil & Anggito</h1>
+            <p class="closing-desc">
+                Merupakan sebuah kehormatan dan kebahagiaan bagi kami jika Bapak/Ibu/Saudara/i berkenan hadir dan memberikan doa restu bagi kami. Terima kasih
+            </p>
+        </div>
+        
+        <div class="footer-credit animate-up" style="animation-delay: 0.2s;">
+            <p><i>Designed with love by : Anggito Suryo</i></p>
+            <p><i>Our instagram : anggitosuryo28</i></p>
+            <div class="footer-icons">
+                <a href="#"><i class="fas fa-globe"></i></a>
+                <a href="https://www.instagram.com/anggitosuryo28/" target="_blank"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ================= AUDIO RESOURCE PLAYER ================= -->
+    <audio id="weddingBgMusic" loop preload="none">
+        <source src="Nuca-masaindah.mp3" type="audio/mpeg">
+    </audio>
+    
+    <button class="music-control-widget paused" id="music-trigger-btn" onclick="toggleWeddingMusic()">
+        <i class="fas fa-compact-disc"></i>
+    </button>
+
+    <!-- MENGHUBUNGKAN FILE JS -->
+    <script src="script.js"></script>
+</body>
+</html>
